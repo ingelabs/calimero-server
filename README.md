@@ -162,7 +162,7 @@ Optional attributes for secure routing:
 
 	`<knxSubnet type="knxip" netif="eth4">224.0.23.12</knxSubnet>`
 
-* Load a user-supplied KNXNetworkLink class to communicate with the KNX subnet (the element text is parsed into constructor arguments of type String, using separators ',' and '|')
+* Load a user-supplied KNXNetworkLink class to communicate with the KNX subnet (the element text is parsed into constructor arguments of type String, using separators ',' and '|'). The class needs a public constructor `(Object[] args)`, or `(KNXMediumSettings settings, Object[] args)` to receive the medium settings of the service container, e.g., to set the maximum APDU length of the subnet
 
 	`<knxSubnet type="user-supplied" class="my.knx.SubnetLink">o1,i2|i4</knxSubnet>`
 
